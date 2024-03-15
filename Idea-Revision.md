@@ -5,9 +5,11 @@ To do:
 Development of the Main Program: The main program should include an interface that will manage the proliferation of programlets, statistical analysis, the ability to intervene and the testing processes.
 
 Design of Programlets: Programlets should be written in assembly language and designed to include the ability to replicate, modify, and test themselves.
+
 Development of Matching and Adaptation Algorithms: Appropriate algorithms should be developed for the proliferation and adaptation processes of programlets.
 
 Testing and Analysis Modules: The main program must have the necessary modules to test the performance of the widgets and perform statistical analysis.
+
 Data Visualization and Monitoring Interface: A user-friendly interface should be developed to visualize results and monitor system performance.
 
 Solution offers:
